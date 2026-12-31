@@ -1,5 +1,7 @@
 <?php
 
+require_once get_stylesheet_directory() . '/inc/archive-venue.php';
+
 add_action('wp_enqueue_scripts', 'tsuruse_enqueue_theme_styles', 20);
 function tsuruse_enqueue_theme_styles() {
     $styles = array(
