@@ -70,6 +70,20 @@
     text-decoration: underline;
 }
 
+.tsuruse-post-archive-page .tsuruse-post-archive-list__link {
+    grid-template-columns: 9rem minmax(0, 1fr) minmax(9rem, 12rem);
+    align-items: center;
+}
+
+.tsuruse-post-archive-list__venue {
+    min-width: 0;
+    color: #5b6f7e;
+    font-size: 0.92rem;
+    font-weight: 400;
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
 .tsuruse-post-archive-list__date {
     color: #5b6f7e;
     font-size: 0.92rem;
@@ -109,5 +123,14 @@
         grid-template-columns: minmax(0, 1fr);
         gap: 4px;
         padding: 12px 0;
+    }
+
+    .tsuruse-post-archive-page .tsuruse-post-archive-list__link {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .tsuruse-post-archive-page .tsuruse-post-archive-list__venue {
+        text-align: left;
+        padding-top: 2px;
     }
 }

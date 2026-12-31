@@ -27,6 +27,9 @@ if (is_home()) :
     return;
 endif;
 
+$is_archive = tsuruse_is_post_archive_query();
+$venue_name = $is_archive ? tsuruse_get_archive_post_venue_name(get_the_ID()) : '';
+
 $is_new = tsuruse_is_post_archive_query()
     ? tsuruse_is_recent_post_within_months(get_the_ID(), 1)
     : tsuruse_is_recent_post(get_the_ID(), 7);
@@ -42,5 +45,8 @@ $is_new = tsuruse_is_post_archive_query()
                 <span class="vk_post_title_new tsuruse-post-archive-list__new" aria-label="新着">新着!!</span>
             <?php endif; ?>
         </span>
+        <?php if ($is_archive) : ?>
+            <span class="tsuruse-post-archive-list__venue"><?php echo esc_html($venue_name); ?></span>
+        <?php endif; ?>
     </a>
 </article>
